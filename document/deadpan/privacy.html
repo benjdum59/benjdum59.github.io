@@ -21,7 +21,7 @@
 
   <main>
     <article class="card">
-      <p class="meta">Last updated: December 14, 2026</p>
+      <p class="meta">Last updated: December 29, 2026</p>
 
       <h2>In short</h2>
       <p>
@@ -41,6 +41,20 @@
         frameworks (Vision or ARKit) and discarded immediately. No photo, video or face data is saved or leaves
         your device, including when playing with several devices. You can refuse camera access: the
         “smiled” button lets players count smiles by hand.
+      </p>
+
+      <h2 id="face-data">Face data (TrueDepth camera)</h2>
+      <p>
+        In multi-device games, on devices with a TrueDepth front camera, Deadpan uses Apple’s ARKit face tracking.
+        It reads only two values, which indicate how much the left and right corners of the mouth are smiling.
+        They are used only to detect a smile during the game, never to identify you, and never for advertising,
+        tracking or profiling.
+      </p>
+      <p>
+        These values are processed in memory on your device and are not retained: they are replaced with each new
+        camera image and cleared when detection stops. Deadpan does not save face data, send it off your device or
+        share it with anyone, including us, other players and third parties. In multi-device games, the other
+        devices only receive the game event that a player smiled.
       </p>
 
       <h2>Data kept on your device only</h2>
